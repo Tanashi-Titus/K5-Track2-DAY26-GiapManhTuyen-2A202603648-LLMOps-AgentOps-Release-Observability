@@ -58,7 +58,7 @@
 - **Override:** `emergency-promotion-v1`, reason “Sales requested urgent rollout; accepting known score regression for a monitored emergency trial”, ticket `INC-20261212-01`. Nên yêu cầu ticket, lý do, người phê duyệt thứ hai, thời hạn ngắn và theo dõi/rollback bắt buộc.
 - **Rollback:** `rollback --to-version 2 --reason "Hotfix v3 showed an 11.67 percentage point score drop versus v2; restore stable production" --ticket INC-20261212-01`; audit cách nhau 11 giây từ override-promoted tới rolled-back. Dời nhãn production về version bất biến nên không cần build/deploy lại code.
 - **Phòng ngừa:** giữ gate so sánh với production baseline; yêu cầu review prompt/config và kiểm tra field-level trên tập escalation trước override; giới hạn override theo ticket/thời gian và bắt buộc giám sát, rollback khi chỉ số vượt ngưỡng.
-- CI cục bộ cho hotfix: `submission/evidence/cp5-ci-hotfix-red.txt` (FAIL). [PR #2](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/pull/2) vẫn mở, chưa merge. Pull-request run [48954847405](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48954847405) và manual dispatch trên head `6ea3e93` ([run 48955184548](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548)) đều FAIL ở gate v3; log manual run ở `submission/evidence/cp5-actions-manual-red.txt`. Ảnh: [check đỏ](../../submission/evidence/cp5-pr-red.jpg).
+- CI cục bộ cho hotfix: `submission/evidence/cp5-ci-hotfix-red.txt` (FAIL). [PR #2](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/pull/2) đã merge vào `main` (merge commit `d076155`). Pull-request run [48954847405](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48954847405) và manual dispatch trên head `6ea3e93` ([run 48955184548](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548)) đều FAIL ở gate v3 theo yêu cầu của CP5; log manual run ở `submission/evidence/cp5-actions-manual-red.txt`. Ảnh: [check đỏ](../../submission/evidence/cp5-pr-red.jpg).
 
 ## 7. Bonus (bỏ trống nếu không làm)
 
@@ -85,11 +85,3 @@
 
 - Tài liệu: `README.md`, `RULES.md`, `CHECKPOINTS.md`, `RUBRIC.md`, `SUBMISSION.md` và [Langfuse Google ADK integration](https://langfuse.com/integrations/frameworks/google-adk).
 - Công cụ: ChatGPT để tra cứu yêu cầu và giải thích lỗi khi triển khai. Metric, trace, digest và audit được lấy từ lần chạy CLI và Langfuse của bài này.
-
-## 11. Hoàn thiện trước khi nộp
-
-- Manual `workflow_dispatch` trên branch `cp5-v3-hotfix`, head `6ea3e93797d99d01891c881d72ae217ec0e010a6`, chạy `release/bundles/v3-hotfix.yaml` và FAIL tại gate: [Actions run 48955184548](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548). PR #2 vẫn mở, chưa merge.
-- Ảnh trace Langfuse, filter version, trace đối chiếu v1/v2 và check xanh/đỏ đã lưu trong `submission/evidence/` và được dẫn ở các mục CP1–CP5.
-- Cần nộp link repository trên LMS theo hướng dẫn lớp.
-- Log chi tiết của manual run: `submission/evidence/cp5-actions-manual-red.txt`.
-- Lần manual dispatch mới nhất trên head `6c7790a0904af304704ef2c418bc030c5e4a82af` cũng bị chặn ở gate v3: [Actions run 48955897429](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955897429). Log ở `submission/evidence/cp5-actions-manual-red.txt`.
