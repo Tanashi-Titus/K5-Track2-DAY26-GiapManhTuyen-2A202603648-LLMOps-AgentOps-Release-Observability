@@ -1,0 +1,10 @@
+CP1 Langfuse trace evidence
+Student: 2A202603648
+
+Fetched from Langfuse Observations v2 filtered by user_id=2A202603648 on 2026-12-12. The four root traces ordered by start_time (UTC) correspond to the sequential examples from src/part1_adk_tracing.py:
+- Example 1 (hello tool): 740e2884bfbca9adfe41a2be5270959e
+- Example 2 (named/tagged trace): cb8c1061db38ed7877f2698efd4b30cc
+- Example 3 (researcher -> writer workflow): 007abc12fddfd0977f894540728ef0c1
+- Example 4 (feedback score): 4f478ea72298be23193a5d45276c1970
+
+Example 4 score: user-feedback=1, comment="The answer was helpful."
