@@ -45,7 +45,7 @@
 
 - Đánh đổi cost/latency so với giới hạn trong policy: p95 tăng 76 ms (7.1%, ratio 1.0708 so với trần 1.3); cost/item tăng $0.000028 (43.1%, ratio 1.4308 so với trần 2.0). Cả hai đều dưới giới hạn.
 - Release `paused` do judge-timeout: `rel-3da47e04e7`, candidate coverage 65% với timeout 0.3 giây. Release được promote: `rel-93fe5b971e`; report ở `submission/reports/rel-93fe5b971e-*.json`. Audit ghi lần lượt `2026-12-12T08:07:50+00:00` và `2026-12-12T08:08:13+00:00`.
-- CI cục bộ: `submission/evidence/cp4-ci-v2-green.txt` (PASS). Pull Request và ảnh check GitHub chưa được tạo.
+- CI cục bộ: `submission/evidence/cp4-ci-v2-green.txt` (PASS). [PR #1](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/pull/1) đã merge sau khi `eval-gate` PASS; [Actions run 48954714289](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48954714289).
 - So sánh cùng ticket T016: v1 trace `7d9145057a53801789bfd281aa89a4c8` sai cả priority và escalate; v2 trace `f4aa8d46565745b0500a218a2e2b87ec` đúng cả ba field.
 
 ## 6. CP5 — Báo cáo sự cố hotfix
@@ -57,7 +57,7 @@
 - **Override:** `emergency-promotion-v1`, reason “Sales requested urgent rollout; accepting known score regression for a monitored emergency trial”, ticket `INC-20261212-01`. Nên yêu cầu ticket, lý do, người phê duyệt thứ hai, thời hạn ngắn và theo dõi/rollback bắt buộc.
 - **Rollback:** `rollback --to-version 2 --reason "Hotfix v3 showed an 11.67 percentage point score drop versus v2; restore stable production" --ticket INC-20261212-01`; audit cách nhau 11 giây từ override-promoted tới rolled-back. Dời nhãn production về version bất biến nên không cần build/deploy lại code.
 - **Phòng ngừa:** giữ gate so sánh với production baseline; yêu cầu review prompt/config và kiểm tra field-level trên tập escalation trước override; giới hạn override theo ticket/thời gian và bắt buộc giám sát, rollback khi chỉ số vượt ngưỡng.
-- CI cục bộ cho hotfix: `submission/evidence/cp5-ci-hotfix-red.txt` (FAIL). Pull Request và ảnh check GitHub đỏ chưa được tạo.
+- CI cục bộ cho hotfix: `submission/evidence/cp5-ci-hotfix-red.txt` (FAIL). [PR #2](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/pull/2) đang mở và không merge; [Actions run 48954847405](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48954847405) thất bại đúng ở gate v3.
 
 ## 7. Bonus (bỏ trống nếu không làm)
 
