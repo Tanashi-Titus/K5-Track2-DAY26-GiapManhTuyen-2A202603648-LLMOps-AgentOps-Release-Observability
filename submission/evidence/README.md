@@ -1,16 +1,16 @@
-# Evidence
+# Minh chứng
 
-Lưu ảnh chụp và log bằng chứng vào thư mục này, rồi dẫn link tới từng file trong báo cáo `report/individual/MSSV_HoTen.md`.
+Ảnh trong thư mục này được chụp trực tiếp từ Langfuse Cloud và GitHub Actions. Báo cáo cá nhân liên kết tới từng ảnh theo checkpoint.
 
-Report JSON do CLI sinh ra nằm ở `submission/reports/`, không để ở đây và không sửa tay.
+## Ảnh chụp
 
-Gợi ý tên file:
+- CP1 — Bốn trace: `cp1-trace-example1.jpg`, `cp1-trace-named.jpg`, `cp1-trace-pipeline.jpg`, `cp1-trace-score.jpg`.
+- CP2 — Danh sách trace lọc theo version v1: `cp2-langfuse-filter-v1.jpg`.
+- CP4 — Actions xanh và trace v1/v2: `cp4-pr-green.jpg`, `cp4-trace-v1.jpg`, `cp4-trace-v1-vs-v2.jpg`.
+- CP5 — Actions đỏ và hai trace hotfix: `cp5-pr-red.jpg`, `cp5-trace-hotfix-1.jpg`, `cp5-trace-hotfix-2.jpg`.
 
-```text
-cp1-trace-example1.png        cp1-trace-named.png       cp1-trace-pipeline.png    cp1-trace-score.png
-cp2-langfuse-filter-v1.png    cp3-gate-inconclusive.txt cp3-gate-scratch.txt
-cp4-pr-green.png              cp4-trace-v1-vs-v2.png
-cp5-pr-red.png                cp5-trace-hotfix-1.png    cp5-trace-hotfix-2.png
-```
+## Log và báo cáo máy
 
-Trước khi commit: che toàn bộ key, token và email trong ảnh/log.
+Các file `.txt` ghi lại lần chạy CLI hoặc workflow tương ứng. Report JSON do CLI tạo được lưu trong `submission/reports/`; không sửa tay các report đó.
+
+Trước khi nộp, kiểm tra ảnh và log để chắc không lộ key hoặc token.

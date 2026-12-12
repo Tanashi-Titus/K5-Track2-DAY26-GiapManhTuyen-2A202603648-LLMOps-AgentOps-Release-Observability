@@ -1,0 +1,15 @@
+GitHub Actions evidence — CP5 v3 hotfix candidate
+Workflow: eval-gate
+Event: workflow_dispatch
+Branch: cp5-v3-hotfix
+Head: 6ea3e93797d99d01891c881d72ae217ec0e010a6
+Candidate: release/bundles/v3-hotfix.yaml
+Run: https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548
+Observed result: Failure, 15 seconds; gate job exited with code 1 on the v3 candidate.
+The PR remains open and unmerged. No credentials are included in this evidence.
+
+
+Latest manual dispatch on current PR head:
+Head: 6c7790a0904af304704ef2c418bc030c5e4a82af
+Run: https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955897429
+Observed result: Failure, 14 seconds; the eval-gate job exited with code 1 on release/bundles/v3-hotfix.yaml.
