@@ -71,8 +71,15 @@
 
 ## 9. Tự đánh giá
 
-- Điểm tự chấm theo `RUBRIC.md` (C1–C6, bonus):
-- Điều bạn học được nhiều nhất:
+- C1 — Trace agent ADK: **10/10**.
+- C2 — Release unit và baseline: **14/15**.
+- C3 — Eval gate: **23/25**.
+- C4 — Candidate và phát hành: **18/20**.
+- C5 — Sự cố hotfix: **18/20**.
+- C6 — Báo cáo và nộp bài: **8/10**.
+- **Tổng điểm chính tự chấm: 91/100.** Bonus: B1 **3/5**, B2 **3/5**, tổng **6/10**.
+- Đây là điểm tự ước lượng theo bằng chứng hiện có; test ẩn chưa được chạy và link repo chưa được nộp trên LMS.
+- Điều bạn học được nhiều nhất: Một thay đổi nhỏ trong cấu hình cũng có thể làm chất lượng giảm, dù câu trả lời vẫn hợp lệ về định dạng. Vì vậy, cần so sánh candidate với baseline, theo dõi từng field qua trace và giữ lại audit để biết chính xác điều gì đã xảy ra. Khi gate phát hiện regression, rollback về version ổn định giúp khôi phục production mà không phải triển khai lại toàn bộ hệ thống.
 
 ## 10. Tài liệu tham khảo
 
@@ -83,6 +90,6 @@
 
 - Manual `workflow_dispatch` trên branch `cp5-v3-hotfix`, head `6ea3e93797d99d01891c881d72ae217ec0e010a6`, chạy `release/bundles/v3-hotfix.yaml` và FAIL tại gate: [Actions run 48955184548](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548). PR #2 vẫn mở, chưa merge.
 - Ảnh trace Langfuse, filter version, trace đối chiếu v1/v2 và check xanh/đỏ đã lưu trong `submission/evidence/` và được dẫn ở các mục CP1–CP5.
-- Cần tự điền điểm C1–C6/bonus và câu trả lời “Điều bạn học được nhiều nhất”; đây là tự đánh giá cá nhân nên cần đúng với trải nghiệm của người nộp.
+- Cần nộp link repository trên LMS theo hướng dẫn lớp.
 - Log chi tiết của manual run: `submission/evidence/cp5-actions-manual-red.txt`.
 - Lần manual dispatch mới nhất trên head `6c7790a0904af304704ef2c418bc030c5e4a82af` cũng bị chặn ở gate v3: [Actions run 48955897429](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955897429). Log ở `submission/evidence/cp5-actions-manual-red.txt`.
