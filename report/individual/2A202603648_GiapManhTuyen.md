@@ -86,3 +86,5 @@
 - Phần tự chấm C1–C6 và câu trả lời cá nhân “Điều bạn học được nhiều nhất” đang để trống để chủ bài tự xác nhận, không tự suy diễn.
 
 - Log chi tiết của manual run: `submission/evidence/cp5-actions-manual-red.txt`.
+
+- Lần manual dispatch mới nhất trên head `6c7790a0904af304704ef2c418bc030c5e4a82af` cũng FAIL đúng ở candidate v3: [Actions run 48955897429](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955897429). Chi tiết nằm trong `submission/evidence/cp5-actions-manual-red.txt`.
