@@ -77,3 +77,10 @@
 
 - Tài liệu đã dùng: `README.md`, `RULES.md`, `CHECKPOINTS.md`, `RUBRIC.md`, `SUBMISSION.md`; [Langfuse Google ADK integration](https://langfuse.com/integrations/frameworks/google-adk).
 - Công cụ AI đã dùng, dùng cho phần nào: ChatGPT hỗ trợ đọc yêu cầu repo, triển khai TODO/bonus và đối chiếu luồng CLI. Metric, report, digest và audit trong bài lấy từ lệnh CLI chạy trên MSSV này.
+
+
+## 11. Bằng chứng Actions mới và mục còn chờ
+
+- Manual `workflow_dispatch` trên branch `cp5-v3-hotfix`, head `6ea3e93797d99d01891c881d72ae217ec0e010a6`, chạy đúng `release/bundles/v3-hotfix.yaml` và FAIL tại gate: [Actions run 48955184548](https://github.com/Tanashi-Titus/K5-Track2-DAY26-GiapManhTuyen-2A202603648-LLMOps-AgentOps-Release-Observability/actions/runs/48955184548). PR #2 tiếp tục để mở, không merge.
+- Ảnh Langfuse cho 4 trace CP1 và ảnh check xanh/đỏ trên GitHub Actions chưa lưu vào `submission/evidence/`; cần bổ sung ảnh thật trước khi nộp nếu yêu cầu chấm đủ C1/C4/C5.
+- Phần tự chấm C1–C6 và câu trả lời cá nhân “Điều bạn học được nhiều nhất” đang để trống để chủ bài tự xác nhận, không tự suy diễn.
